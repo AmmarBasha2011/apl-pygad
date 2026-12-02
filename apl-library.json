@@ -1,0 +1,20 @@
+{
+  "name": "pygad",
+  "package": "pygad",
+  "version": "1.0.0",
+  "title": "مكتبة pygad — الخوارزمية الجينية للغة APL",
+  "description": "الخوارزمية الجينية. كلمات عربية للغة APL تلف حزمة pygad.",
+  "entry": "pygad_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pygad"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pygad"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pygad"
+}
